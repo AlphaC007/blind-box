@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alphac007.github.io/blind-box/sitemap.xml
